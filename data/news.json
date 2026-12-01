@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1796114654669-150",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "titleKo": "Netomi는 기업용 에이전트 웹을 잠금 해제합니다.",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "summaryKo": "Netomi의 Agentic Digital Experience Studio는 OpenAI의 최첨단 인텔리전스를 사용하여 각 고객이 탐색할 때 브랜드의 디지털 세계를 형성합니다.",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-01T08:44:14.669Z"
+  },
+  {
+    "id": "openai-1796114656522-969",
+    "title": "People must remain in control of the future",
+    "titleKo": "사람들은 미래를 계속 통제해야 합니다.",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "summaryKo": "OpenAI는 AI의 능력이 향상됨에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 출발점을 제안합니다.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-01T08:44:16.522Z"
+  },
+  {
+    "id": "openai-1796114658403-13",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "titleKo": "Smart Biz iT는 도트로 중소기업을 위한 사이버 코치를 구축합니다.",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "summaryKo": "설립자 Shawn Thornton의 도트는 작업과 후속 조치를 조정하고 문제를 파악하여 소규모 팀이 SecuriNav를 개발하는 동안 고객에게 서비스를 제공하도록 돕습니다.",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "date": "2026-11-30",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-01T08:44:18.403Z"
+  },
+  {
+    "id": "google-ai-1796114659822-80",
+    "title": "How agents are reshaping software engineering",
+    "titleKo": "에이전트가 소프트웨어 엔지니어링을 재구성하는 방법",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "summaryKo": "Google Antigravity 리더인 Varun Mohan이 자율 에이전트와 Gemini 4가 일상적인 소프트웨어 엔지니어링을 어떻게 바꾸고 있는지 공유합니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "date": "2026-11-30",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-01T08:44:19.822Z"
+  },
+  {
+    "id": "google-ai-1796114660529-625",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "titleKo": "검색 서비스 기록에 대한 새로운 모델 학습 컨트롤을 출시하고 있습니다.",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "summaryKo": "검색, 지도, 쇼핑 기록을 유지하면서 AI 교육을 선택 해제할 수 있는 새로운 설정으로 Google 데이터를 관리하세요. 당신의 것을 업데이트하십시오.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "date": "2026-11-30",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-01T08:44:20.529Z"
+  },
+  {
     "id": "openai-1795574924174-905",
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "titleKo": "GPT-6 모델은 고유한 단백질 설계 기능을 보여줍니다.",
