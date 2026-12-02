@@ -1,5 +1,27 @@
 [
   {
+    "id": "openai-1796224727927-908",
+    "title": "Bringing dots to more people in ChatGPT",
+    "titleKo": "ChatGPT에서 더 많은 사람들에게 점 제공",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "summaryKo": "이제 전 세계 ChatGPT Plus에서 Dots를 사용할 수 있습니다. 일상적인 작업을 처리하고, 여러 앱에서 작동하며, 집과 직장에서 도움을 주는 능동적인 도우미를 만나보세요.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-02T15:18:47.927Z"
+  },
+  {
+    "id": "openai-1796224728636-449",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "titleKo": "OpenAI와 AWS가 re:Invent에서 파트너십을 확장합니다.",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "summaryKo": "OpenAI와 AWS는 기업이 사이버 방어를 강화하고 AI를 프로덕션에 도입할 수 있도록 파트너십을 확대하고 있습니다.",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "date": "2026-12-01",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-02T15:18:48.637Z"
+  },
+  {
     "id": "openai-1796114654669-150",
     "title": "Netomi unlocks the agentic web for the enterprise",
     "titleKo": "Netomi는 기업용 에이전트 웹을 잠금 해제합니다.",
