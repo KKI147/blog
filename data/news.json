@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1796327954318-389",
+    "title": "How we measure alignment",
+    "titleKo": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "summaryKo": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:14.318Z"
+  },
+  {
+    "id": "openai-1796327955399-690",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "titleKo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "summaryKo": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:15.399Z"
+  },
+  {
+    "id": "openai-1796327956751-823",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "titleKo": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "summaryKo": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "date": "2026-12-03",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:16.751Z"
+  },
+  {
+    "id": "google-ai-1796327965940-807",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "titleKo": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "summaryKo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-03",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-03T19:59:25.940Z"
+  },
+  {
+    "id": "google-ai-1796327967208-965",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "titleKo": "3 Gemini holiday trends — and prompts to try",
+    "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "summaryKo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "date": "2026-12-03",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-03T19:59:27.209Z"
+  },
+  {
     "id": "openai-1796224727927-908",
     "title": "Bringing dots to more people in ChatGPT",
     "titleKo": "ChatGPT에서 더 많은 사람들에게 점 제공",
@@ -9,6 +64,72 @@
     "date": "2026-12-02",
     "source": "OpenAI",
     "scrapedAt": "2026-12-02T15:18:47.927Z"
+  },
+  {
+    "id": "openai-1796327957941-877",
+    "title": "The demand for frontier intelligence",
+    "titleKo": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "summaryKo": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:17.941Z"
+  },
+  {
+    "id": "openai-1796327959211-498",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "titleKo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "summaryKo": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:19.211Z"
+  },
+  {
+    "id": "openai-1796327960468-596",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "titleKo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "summaryKo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:20.468Z"
+  },
+  {
+    "id": "openai-1796327961784-67",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "titleKo": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summaryKo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:21.784Z"
+  },
+  {
+    "id": "openai-1796327963306-352",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "titleKo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "summaryKo": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:23.306Z"
+  },
+  {
+    "id": "openai-1796327964514-484",
+    "title": "Momentic builds software tests that adapt as products change",
+    "titleKo": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "summaryKo": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "date": "2026-12-02",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-03T19:59:24.514Z"
   },
   {
     "id": "openai-1796224728636-449",
