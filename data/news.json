@@ -1,5 +1,16 @@
 [
   {
+    "id": "openai-1796517339771-620",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "titleKo": "암호화의 최근 발전에 관한 OpenAI와 Anthropic의 공동 성명",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "summaryKo": "OpenAI와 Anthropic은 온라인에서 사용되는 일부 암호화의 약점을 보고하고 영향을 받지 않는 NIST의 포스트 양자 표준의 빠른 채택을 지원합니다.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-06T00:35:39.771Z"
+  },
+  {
     "id": "openai-1796433843628-107",
     "title": "Expanding AI access for California’s public servants",
     "titleKo": "캘리포니아 공무원의 AI 접근성 확대",
