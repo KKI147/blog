@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1796788550144-533",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "titleKo": "심각한 취약점에 대한 공동 대응 확대",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "summaryKo": "OpenAI가 Codex를 사용하여 취약성 대응을 조정하고, 소프트웨어 제품 전반의 위험을 평가하고, 패치가 출시되기 전에 방어를 테스트하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "date": "2026-12-08",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-09T03:55:50.144Z"
+  },
+  {
+    "id": "openai-1796788550830-866",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "titleKo": "Perplexity는 Codex 및 Daybreak를 사용하여 AI 검색을 구축하고 보호합니다.",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "summaryKo": "Perplexity 사용자가 어떻게 GPT-6 Astra 및 GPT-6 Sol을 사용하여 복잡한 작업을 완료하고 엔지니어가 Codex 및 Daybreak를 사용하여 소프트웨어를 구축하는지 알아보세요.",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-09T03:55:50.830Z"
+  },
+  {
+    "id": "openai-1796788551514-853",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "titleKo": "Millennium은 OpenAI 모델 및 전문 지식에 대한 액세스를 확장합니다.",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "summaryKo": "Millennium은 다년 계약에 따라 ChatGPT 및 Codex에 대한 액세스를 확대하고 있습니다. OpenAI 엔지니어들은 투자 회사 팀과 계속 협력할 것입니다.",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-09T03:55:51.514Z"
+  },
+  {
+    "id": "google-ai-1796788552204-315",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "titleKo": "최고의 이미지 모델인 Nano Banana 3를 사용하여 검색에서 이미지를 만들고 편집하세요.",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "summaryKo": "Nano Banana 3를 사용하여 Google 검색에서 이미지를 만들고 편집하세요. 정밀한 단계별 편집과 투명한 배경을 즐겨보세요. 새로운 내용을 확인하세요.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "date": "2026-12-08",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-09T03:55:52.204Z"
+  },
+  {
+    "id": "google-ai-1796788552891-672",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "titleKo": "2027년을 계획하기 전에 Google Analytics의 Ask Advisor를 사용하여 2026년에 효과가 있었던 것이 무엇인지 알아보세요.",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "summaryKo": "Google Analytics의 Ask Advisor를 사용하여 2026년 결과를 검토하세요. 대화형 Gemini 인사이트를 사용하여 성과를 진단하세요. 세부정보를 확인하세요.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "date": "2026-12-08",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-09T03:55:52.891Z"
+  },
+  {
     "id": "cursor-1796604065315-347",
     "title": "Multiplayer Agents Everywhere you Work",
     "titleKo": "작업하는 곳 어디에서나 멀티플레이어 에이전트",
