@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1796889327372-269",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "titleKo": "OpenAI와 Moonshot이 협력하여 폭력 관련 피해를 예방하기 위한 조기 개입 도입",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "summaryKo": "OpenAI와 Moonshot이 폭력 관련 피해를 방지하기 위해 채팅 내 경고 및 임시 계정 일시 중지를 통해 ChatGPT 보호 장치를 강화하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-10T07:55:27.372Z"
+  },
+  {
+    "id": "openai-1796889328079-146",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "titleKo": "Mazda와 OpenAI가 Astra를 통해 자동차 디자인을 다시 생각하는 방법",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "summaryKo": "Mazda와 OpenAI는 시뮬레이션을 사용하여 충돌 구성 요소를 테스트하고 공기 역학을 개선하며 향후 연구에 정보를 제공함으로써 자동차 설계용 AI 에이전트를 탐색합니다.",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-09",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-10T07:55:28.079Z"
+  },
+  {
+    "id": "openai-1796889328791-984",
+    "title": "How much water and electricity does AI use?",
+    "titleKo": "AI는 얼마나 많은 물과 전기를 사용합니까?",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "summaryKo": "새로운 연구에서는 ChatGPT 및 Codex 쿼리에 응답하는 데 사용되는 에너지, 물 및 배출량을 추정합니다. 조사 결과, 방법론 및 한계를 살펴보세요.",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "date": "2026-12-09",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-10T07:55:28.791Z"
+  },
+  {
+    "id": "google-ai-1796889330684-225",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "titleKo": "적격 코딩 에이전트에서 Google AI Ultra 요금제를 사용해 보세요",
+    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "summaryKo": "Amp의 Gemini 4, Vercel의 fx, Hermes Agent, omp, OpenClaw, OpenCode 및 Pi와 함께 Google AI Ultra 계획을 사용하세요.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "date": "2026-12-09",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-10T07:55:30.684Z"
+  },
+  {
+    "id": "google-ai-1796889331383-621",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "titleKo": "우리는 정책 입안자를 위한 AI 연구 보조원을 공동 설계하고 있습니다.",
+    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "summaryKo": "Google은 정책 입안자가 남아프리카 공화국의 정책 초안을 테스트하는 데 도움을 주는 AI 보조 도구인 Policy Compass를 공동 설계하고 있습니다. 세부정보를 확인하세요.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "date": "2026-12-09",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-10T07:55:31.383Z"
+  },
+  {
     "id": "openai-1796788550144-533",
     "title": "Scaling a coordinated response to critical vulnerabilities",
     "titleKo": "심각한 취약점에 대한 공동 대응 확대",
