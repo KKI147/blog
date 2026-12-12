@@ -1,5 +1,27 @@
 [
   {
+    "id": "openai-1797069378600-571",
+    "title": "Introducing GPT‑6.3 Astra",
+    "titleKo": "GPT‑6.3 Astra 소개",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summaryKo": "여러분의 힘든 작업을 위한 새로운 플래그십 모델인 GPT‑6.3 Astra를 소개합니다.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-12T09:56:18.600Z"
+  },
+  {
+    "id": "openai-1797069379274-823",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "titleKo": "Mozilla가 GPT-6 Cyber를 사용하여 146개의 Firefox 버그를 찾은 방법",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summaryKo": "Mozilla는 GPT-6 Cyber를 사용한 테스트에서 약 3주 동안 146개의 Firefox 버그를 발견했다고 보고했습니다. 브라우저 엔지니어는 사용자에게 도달하기 전에 결과를 평가하고 수정 사항을 검토합니다.",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-11",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-12T09:56:19.274Z"
+  },
+  {
     "id": "openai-1796981182678-676",
     "title": "Investing in San Francisco",
     "titleKo": "Investing in San Francisco",
