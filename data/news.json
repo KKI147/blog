@@ -1,5 +1,93 @@
 [
   {
+    "id": "google-ai-1797344821809-44",
+    "title": "3 things we learned from 60 million AI interactions",
+    "titleKo": "6천만 건의 AI 상호작용에서 배운 3가지",
+    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "summaryKo": "AI는 이제 직업 5개 중 거의 4개에 접촉하지만 대화 10개 중 9개는 업무 외부에서 발생합니다. 최신 ATLAS 데이터가 보여주는 또 다른 내용은 다음과 같습니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "date": "2026-12-15",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-15T14:27:01.809Z"
+  },
+  {
+    "id": "openai-1797344814178-124",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "titleKo": "OpenAI와 NORAD가 \"NORAD Tracks Santa\"에 더 많은 크리스마스 마법을 선사합니다.",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "summaryKo": "Holiday Workshop에서 OpenAI와 NORAD의 세 가지 휴가 활동을 살펴보세요. 엘프에게 옷을 입히고, 자신만의 장난감을 디자인하고, 고전적인 휴일 이야기를 자신만의 방식으로 바꿔보세요.",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:54.178Z"
+  },
+  {
+    "id": "openai-1797344814853-484",
+    "title": "Meet Skydive",
+    "titleKo": "스카이다이빙을 만나보세요",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "summaryKo": "Skydive를 사용하면 ChatGPT가 Mac을 실시간으로 확인하고 작동할 수 있습니다. 타이핑하거나 음성으로 지시하고 작동하는 동안 안내하세요.",
+    "url": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:54.853Z"
+  },
+  {
+    "id": "openai-1797344815516-388",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "titleKo": "초지능 시대에 인간의 이해를 보존하다",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "summaryKo": "OpenAI는 AI 연구를 인간의 지시에 따라 유지하는 방법과 완전한 재귀적 자기 개선을 추구하지 않는 이유를 설명합니다.",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:55.516Z"
+  },
+  {
+    "id": "openai-1797344816195-551",
+    "title": "Is insurance the answer?",
+    "titleKo": "보험이 답인가요?",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "summaryKo": "Dean Ball은 보험사가 독립적인 평가를 사용하여 연구실 내 최첨단 AI 에이전트에 대한 통제력을 상실할 위험에 대한 가격을 책정할 수 있는 방법을 탐구합니다.",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:56.195Z"
+  },
+  {
+    "id": "openai-1797344818085-801",
+    "title": "How teams across MIXI build software with Codex",
+    "titleKo": "MIXI 팀이 Codex를 사용하여 소프트웨어를 구축하는 방법",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "summaryKo": "MIXI는 Codex를 사용하여 모바일 게임을 테스트하고 팀 전체에 걸쳐 도구를 구축합니다. 코딩을 해본 적이 없는 한 직원은 약 일주일 만에 로봇을 센서에 연결해 시험해 보았습니다.",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:58.085Z"
+  },
+  {
+    "id": "openai-1797344819129-831",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "titleKo": "CodeRabbit에서 디자이너는 Codex를 사용하여 아이디어를 소프트웨어로 전환합니다.",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "summaryKo": "Isabella Wang은 첫 번째 풀 리퀘스트부터 고객이 좋아하는 애니메이션까지 Codex를 사용하여 디자인을 제작 단계까지 진행합니다.",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:59.129Z"
+  },
+  {
+    "id": "openai-1797344819798-951",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "titleKo": "Ollive AI는 Decisions API 및 Codex를 통해 에이전트를 지속적으로 확인합니다.",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "summaryKo": "Ollive AI는 잠재적인 위반 사항을 표시하기 위해 Decisions API를 사용하고 수정 사항을 테스트하기 위해 Codex를 사용하여 AI 책임에 대한 보험 계층을 구축하고 있습니다.",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "date": "2026-12-14",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-15T14:26:59.798Z"
+  },
+  {
     "id": "openai-1797069378600-571",
     "title": "Introducing GPT‑6.3 Astra",
     "titleKo": "GPT‑6.3 Astra 소개",
