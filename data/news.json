@@ -11,6 +11,83 @@
     "scrapedAt": "2026-12-15T14:27:01.809Z"
   },
   {
+    "id": "openai-1797411028002-918",
+    "title": "The judgement bubble",
+    "titleKo": "심판의 거품",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "summaryKo": "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI를 사용하더라도 조언을 받는 데 드는 비용이 인간 판단의 여지를 남기는 이유를 탐구합니다.",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-16T08:50:28.002Z"
+  },
+  {
+    "id": "openai-1797411028686-541",
+    "title": "Dynamic Weird Machine Programming",
+    "titleKo": "동적 이상한 기계 프로그래밍",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "summaryKo": "OpenAI는 GPT-6 사이버 및 동적 이상한 기계 프로그래밍을 사용하여 NGINX HTTP/2 취약성을 평가했습니다. 일부 결함은 이전에 생각했던 것보다 더 안정적으로 악용될 수 있습니다.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-16T08:50:28.686Z"
+  },
+  {
+    "id": "openai-1797411029359-830",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "titleKo": "AI 활용이 가속화되고 있다. 기업 간 격차도 마찬가지다.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "summaryKo": "2026년에는 엔터프라이즈 AI 사용이 두 배 이상 증가했으며 에이전트는 산업 전반에 걸쳐 확산되었습니다. 프론티어 기업이 AI와 어떻게 협력하고 2027년 에이전트 기업을 준비하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-16T08:50:29.359Z"
+  },
+  {
+    "id": "openai-1797411030038-46",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "titleKo": "Meesho가 AI를 통해 위험도가 낮은 풀 요청을 삭제하는 방법",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "summaryKo": "GPT‑6.1 Sol 및 Codex SDK로 구축된 Meesho의 코드 검토 시스템은 입증된 버그를 확인하고 사람이 검토할 수 있도록 위험도가 높은 변경 사항을 표시합니다.",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "2026-12-15",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-16T08:50:30.038Z"
+  },
+  {
+    "id": "google-ai-1797411030707-1",
+    "title": "A more helpful creative agent in Google Flow",
+    "titleKo": "Google Flow의 더욱 유용한 크리에이티브 에이전트",
+    "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "summaryKo": "Google Flow 에이전트는 AI Ultra의 실험적 미리보기를 시작하여 하나의 작업 공간에서 브리핑을 완성된 멀티샷 비디오로 전환하는 데 도움을 줍니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "date": "2026-12-15",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-16T08:50:30.707Z"
+  },
+  {
+    "id": "google-ai-1797411031376-95",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "titleKo": "Gemini 4가 과학자들의 연구 가속화를 돕는 방법",
+    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "summaryKo": "Gemini 4와 Google Antigravity가 양자 물리학, 단백질 생물학, 과학 시뮬레이션 전반에서 발견을 어떻게 가속화하는지 알아보세요.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "date": "2026-12-15",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-16T08:50:31.376Z"
+  },
+  {
+    "id": "google-ai-1797411032043-30",
+    "title": "How scientists really use AI, according to new data",
+    "titleKo": "새로운 데이터에 따르면 과학자들이 실제로 AI를 사용하는 방법",
+    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "summaryKo": "새로운 Google, Google DeepMind 및 MIT FutureTech 연구에서는 과학자들이 AI를 사용하여 시간을 절약하고 새로운 질문에 답하는 방법을 보여줍니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "date": "2026-12-15",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-16T08:50:32.043Z"
+  },
+  {
     "id": "openai-1797344814178-124",
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "titleKo": "OpenAI와 NORAD가 \"NORAD Tracks Santa\"에 더 많은 크리스마스 마법을 선사합니다.",
