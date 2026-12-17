@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1797546682314-517",
+    "title": "Global post-election report",
+    "titleKo": "글로벌 선거 후 보고서",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "summaryKo": "OpenAI는 ChatGPT가 2026년 유권자가 신뢰할 수 있는 정보를 찾는 데 어떻게 도움이 되었는지 검토합니다. 이 보고서는 AI 오용을 억제하고 선거 시스템을 보호하기 위한 노력을 다루고 있습니다.",
+    "url": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-17T22:31:22.314Z"
+  },
+  {
+    "id": "openai-1797546682975-302",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "titleKo": "PerfectTed는 AI를 모두의 이점으로 만들고 있습니다.",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "summaryKo": "PerfectTed가 어떻게 ChatGPT, Codex 및 OpenAI API를 사용하여 창의력을 발휘하고 워크플로를 자동화하며 팀이 글로벌 말차 브랜드를 확장할 수 있도록 지원하는지 알아보세요.",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "date": "2026-12-17",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-17T22:31:22.975Z"
+  },
+  {
+    "id": "google-ai-1797546684501-792",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "titleKo": "생물의학용 EmbeddingGemma 소개",
+    "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "summaryKo": "생물의학용 EmbeddingGemma를 사용하여 텍스트, 이미지, 단일 세포 데이터에 대한 비공개 다중 모드 검색 및 분류를 구축하세요.",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "date": "2026-12-17",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-17T22:31:24.501Z"
+  },
+  {
+    "id": "google-ai-1797546685167-214",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "titleKo": "실시간 시장 데이터와 즉각적인 통찰력을 얻으려면 iOS에서 새로운 Google Finance 앱을 사용해 보세요.",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "summaryKo": "이제 새로운 Google Finance 앱이 iOS에 출시되었습니다. 실시간 데이터로 포트폴리오를 추적하고 즉각적인 AI 통찰력을 얻으세요. 오늘 앱을 다운로드하세요.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "date": "2026-12-17",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-17T22:31:25.167Z"
+  },
+  {
+    "id": "google-ai-1797546686910-403",
+    "title": "What artists taught us about creative tools in 2026",
+    "titleKo": "2026년 예술가들이 우리에게 창의적인 도구에 관해 가르쳐준 것",
+    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "summaryKo": "영화 제작자, 음악가, 디자이너 및 큐레이터는 창의적인 도구에서 필요한 것이 무엇인지 보여주었습니다. 2026년의 4가지 시사점은 다음과 같습니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "date": "2026-12-17",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-17T22:31:26.910Z"
+  },
+  {
     "id": "openai-1797467845562-670",
     "title": "How Deutsche Telekom turns conversation into connection",
     "titleKo": "Deutsche Telekom이 대화를 연결로 바꾸는 방법",
