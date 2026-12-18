@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1797632869589-218",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "titleKo": "최신 정보 유지: 에이전트 중재 AI 연구에 대한 인간의 감독 측정",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "summaryKo": "OpenAI는 AI 연구에서 인간의 감독을 측정하고 Codex가 실험을 설계할 때 내리는 결정과 연구자가 이를 식별할 수 있는 빈도를 추적합니다.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-18T22:27:49.589Z"
+  },
+  {
+    "id": "openai-1797632870285-852",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "titleKo": "ChatGPT에서 지능형 UI를 구축한 방법",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "summaryKo": "OpenAI가 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임 및 플랫폼 기반 렌더러를 사용하여 ChatGPT에서 지능형 UI를 구축한 방법을 알아보세요.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-18T22:27:50.285Z"
+  },
+  {
+    "id": "openai-1797632870982-577",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "titleKo": "전이중 비디오를 갖춘 GPT-Live-1.2 소개",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "summaryKo": "GPT-Live-1.2는 ChatGPT 및 OpenAI API에 전이중 비디오를 제공합니다. 실시간으로 듣고 응답하면서 공유하는 내용을 볼 수 있습니다.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-18T22:27:50.982Z"
+  },
+  {
+    "id": "openai-1797632871678-425",
+    "title": "Market beyond your means",
+    "titleKo": "당신의 수단을 넘어서는 시장",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "summaryKo": "마케팅용 ChatGPT를 사용하여 새로운 마케팅 플러그인을 통해 고객 조사를 캠페인 개요, 브랜드 이메일, 광고 및 비디오로 전환하세요.",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-18T22:27:51.678Z"
+  },
+  {
+    "id": "google-ai-1797632873400-345",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "titleKo": "Google의 2026년 검토: 에이전트 시대를 위한 연구 혁신",
+    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "summaryKo": "사람들이 일하고, 만들고, 문제를 해결하는 방식을 변화시킨 Google의 한 해 동안의 발전을 되돌아보세요.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "date": "2026-12-18",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-18T22:27:53.400Z"
+  },
+  {
     "id": "openai-1797546682314-517",
     "title": "Global post-election report",
     "titleKo": "글로벌 선거 후 보고서",
