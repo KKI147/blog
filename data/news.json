@@ -55,6 +55,39 @@
     "scrapedAt": "2026-12-18T22:27:53.400Z"
   },
   {
+    "id": "openai-1797716588358-852",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "titleKo": "소규모 자산 회사가 ChatGPT, Codex 및 도트를 업무에 활용하는 방법",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "summaryKo": "Abundance Wealth Counselors는 AI를 활용하여 서류 작업을 자동화하고, 맞춤형 도구를 구축하고, 문제가 발생하기 전에 문제를 포착합니다.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-19T21:43:08.358Z"
+  },
+  {
+    "id": "openai-1797716589021-885",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "titleKo": "Qodo는 50% 적은 토큰으로 코드를 1.5배 빠르게 검토합니다.",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "summaryKo": "GPT-5.6은 GPT-5.5에 비해 검토 속도를 높이고 토큰 사용을 줄이는 반면, GPT-6은 사용자가 조치를 취하는 버그 발견 비율을 20% 높입니다.",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-19T21:43:09.021Z"
+  },
+  {
+    "id": "openai-1797716589681-310",
+    "title": "From better models to faster inference with Etched",
+    "titleKo": "더 나은 모델부터 Etched를 통한 더 빠른 추론까지",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "summaryKo": "OpenAI 모델은 에칭 칩에 대한 추론 속도를 높였습니다. 28시간 만에 Kimi-K3 커널을 구축하고 최적화하여 예상 성능 상한의 97%에 도달했습니다.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "date": "2026-12-18",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-19T21:43:09.681Z"
+  },
+  {
     "id": "openai-1797546682314-517",
     "title": "Global post-election report",
     "titleKo": "글로벌 선거 후 보고서",
