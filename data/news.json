@@ -1,5 +1,60 @@
 [
   {
+    "id": "openai-1797901301988-625",
+    "title": "Introducing OpenAI Voyager",
+    "titleKo": "OpenAI Voyager 소개",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "summaryKo": "OpenAI Voyager는 기업과 연구자가 AI 기능의 차세대 도약에 액세스하여 오랜 문제를 해결하고 이전에는 불가능했던 결과를 달성할 수 있도록 하는 새로운 프로그램입니다.",
+    "url": "https://openai.com/index/voyager",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T01:01:41.988Z"
+  },
+  {
+    "id": "openai-1797901302649-503",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "titleKo": "GPT-Ada는 물리학자들이 수십 년 된 문제를 해결하도록 돕습니다.",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "summaryKo": "두 개의 사전 출판물에서 물리학자들은 GPT-Ada가 어떻게 가속 우주를 모델링하고 실시간으로 표준 모델 시뮬레이션에 더 가까워지는 데 도움이 되었는지 설명합니다.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T01:01:42.649Z"
+  },
+  {
+    "id": "openai-1797901303314-385",
+    "title": "The next generation of game development",
+    "titleKo": "차세대 게임 개발",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "summaryKo": "OpenAI는 GPT-Ada를 사용하여 2주 만에 두 개의 게임을 구축했습니다. 우리는 영화 제작자와 함께 CRITTERZ를 조정하고 처음부터 Bite Size Town을 구축했습니다.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T01:01:43.314Z"
+  },
+  {
+    "id": "openai-1797901303981-838",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "titleKo": "Daybreak의 GPT‑6.2 사이버 및 사이버 핵심 모델 소개",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "summaryKo": "Daybreak Red를 통해 조기에 액세스할 수 있는 취약성 연구 및 바이너리 리버스 엔지니어링을 위한 OpenAI의 최신 사이버 보안 모델인 GPT-6.2 Cyber를 만나보세요.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T01:01:43.981Z"
+  },
+  {
+    "id": "google-ai-1797901304647-34",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "titleKo": "2026년 가장 유용한 팁과 프롬프트 70가지",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "summaryKo": "다음은 Gemini, Gemini Notebook, 검색 AI 모드, Google 포토 등에 대한 2026년 Google의 가장 유용한 AI 팁과 메시지 중 70가지입니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "date": "2026-12-21",
+    "source": "Google AI",
+    "scrapedAt": "2026-12-22T01:01:44.647Z"
+  },
+  {
     "id": "openai-1797632869589-218",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "titleKo": "최신 정보 유지: 에이전트 중재 AI 연구에 대한 인간의 감독 측정",
