@@ -1,5 +1,38 @@
 [
   {
+    "id": "openai-1797982467904-306",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "titleKo": "금융 서비스를 위한 새로운 ChatGPT는 GPT-6.3 Astra로 더욱 스마트해졌습니다.",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "summaryKo": "GPT-6.3 Astra를 사용하여 금융 서비스를 위한 새로운 ChatGPT를 살펴보세요. 더욱 강력한 재무 추론, 향상된 재무 검색, 회사 심사 도구 및 확장된 재무 데이터를 제공합니다.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T23:34:27.904Z"
+  },
+  {
+    "id": "openai-1797982468570-316",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "titleKo": "안전 사례에 대한 OpenAI의 접근 방식에 대한 업데이트",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "summaryKo": "OpenAI는 안전 사례를 사용하여 훈련 실행을 시작하거나 일시 중지할 시기를 결정합니다. 팀이 정렬, 억제 및 모니터링을 평가하는 방법을 설명합니다.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T23:34:28.570Z"
+  },
+  {
+    "id": "openai-1797982469232-473",
+    "title": "Opening an OpenAI Office in Canada",
+    "titleKo": "캐나다에 OpenAI 사무소 개설",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "summaryKo": "OpenAI는 토론토에 사무실을 열고 현지에서 채용하고 있습니다. 캐나다 기업이 AI를 사용하여 재고를 관리하고 재무 문서를 검토하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "2026-12-22",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T23:34:29.232Z"
+  },
+  {
     "id": "openai-1797901301988-625",
     "title": "Introducing OpenAI Voyager",
     "titleKo": "OpenAI Voyager 소개",
@@ -53,6 +86,17 @@
     "date": "2026-12-21",
     "source": "Google AI",
     "scrapedAt": "2026-12-22T01:01:44.647Z"
+  },
+  {
+    "id": "openai-1797982469892-203",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "titleKo": "Hebbia는 GPT-6.3을 사용하여 40% 더 적은 단계로 정답을 얻습니다.",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "summaryKo": "GPT-6.3 Astra를 통해 Hebbia는 거래 팀이 수치를 종합하는 데 소요되는 시간을 줄이고 수치의 의미를 평가하는 데 더 많은 시간을 할애할 수 있도록 지원합니다.",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "2026-12-21",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-22T23:34:29.892Z"
   },
   {
     "id": "openai-1797632869589-218",
