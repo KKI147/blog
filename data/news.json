@@ -1,5 +1,16 @@
 [
   {
+    "id": "openai-1798068751022-769",
+    "title": "Animating worlds",
+    "titleKo": "애니메이션 세계",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summaryKo": "아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법에 대한 심층 미리보기입니다.",
+    "url": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-23",
+    "source": "OpenAI",
+    "scrapedAt": "2026-12-23T23:32:31.022Z"
+  },
+  {
     "id": "openai-1797982467904-306",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "titleKo": "금융 서비스를 위한 새로운 ChatGPT는 GPT-6.3 Astra로 더욱 스마트해졌습니다.",
